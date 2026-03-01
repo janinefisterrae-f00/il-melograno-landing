@@ -1,0 +1,23 @@
+/*
+Theme Name: Il Melograno Child
+Template: astra
+Description: Landing page per ristorante con SEO locale
+Version: 1.0
+*/
+
+/* WhatsApp Button */
+.whatsapp-cta {
+  background: #25D366;
+  color: white !important;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* Schema.org styles */
+.restaurant-schema {
+  display: none;
+}
